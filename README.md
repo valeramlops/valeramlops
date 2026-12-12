@@ -26,7 +26,7 @@
 ### Projects
 * **[PipeSim](https://github.com/valeramlops/PipeSim)** — MLOps pipeline simulator platform with FastAPI, PostgreSQL, Celery, Docker Compose, CI/CD, Prometheus, Grafana, and NVIDIA DCGM monitoring.
 * **[AI Shop Assistant](https://github.com/valeramlops/shop-ai-assistant)** *(In Progress)* — LLM agent with hybrid PostgreSQL search (`pgvector` + `tsvector`), tool calling, and automated quality/cost evals.
-* **[HydraQ_Alpha](https://github.com/valeramlops/HydraQ_Alpha)** *(In Progress)* — Early-stage QMLOps research prototype for chaotic dynamics modeling via Quantum Reservoir Computing (`PyTorch complex64`, FastAPI, Celery, MinIO S3).
+* **[WIP] [HydraQ_Alpha](https://github.com/valeramlops/HydraQ_Alpha)** *(In Progress)* — Early-stage QMLOps research prototype for chaotic dynamics modeling via Quantum Reservoir Computing (`PyTorch complex64`, FastAPI, Celery, MinIO S3).
 
 ---
 
