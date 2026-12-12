@@ -5,26 +5,28 @@
 ---
 
 ### Commercial Experience (NDA)
-* **Computer Vision Engineer (Middle) — Applied Technologies**
-  * Built and optimized a worker-safety PPE detection & tracking pipeline (`YOLO11`, `RF-DETR Small`, `ByteTrack`) with dataset cleaning and FP32 `ONNX` export (`512×512`).
-  * Also worked on *training* and *fine-tuning* RF-DETR models
-  * The model was integrated **unchanged into a commercial production contract in the UAE**.
-* **AI Agents & ML R&D (Intern) — Applied Technologies**
-  * Designing an e-commerce AI assistant with hybrid search (`PostgreSQL` + `pgvector` + `tsvector` + RRF), read-only DB isolation, deterministic business logic, and automated evals (`Tool Accuracy`, `Faithfulness`).
+
+* **ML / Computer Vision Engineer — Applied Technologies**
+  * **Industrial Safety CV (UAE Commercial Contract):** Worked on training and fine-tuning RF-DETR models. Also built and optimized a PPE detection & tracking pipeline (`YOLO11`, `RF-DETR Small`, `ByteTrack`) with automated dataset cleaning and FP32 `ONNX` export (`512×512`). Deployed **unchanged into a commercial production contract in the UAE**.
+  * **AI Agents & RAG:** Architecting an e-commerce AI assistant with hybrid search (`PostgreSQL` + `pgvector` + `tsvector` + RRF), read-only DB isolation, deterministic business logic, and automated evals (`Tool Accuracy`, `Faithfulness`, cost/latency tracking).
+
+* **Computer Vision Engineer — Video Forensics & Enhancement System (B2B Contract, NDA)**
+  * Developed an interactive `Python` / `PyTorch (CUDA)` tool for enhancing low-quality surveillance footage.
+  * Implemented interactive ROI selection (selecting a target object or person directly on a video frame), combining mathematical image processing with AI-based upscaling and facial/detail restoration (`OpenCV`, `ControlNet`, `CodeFormer`), multi-stage enhancement presets, and export of processed frames.
 
 ---
 
 ### Core Tech Stack
-* **ML / CV / LLM:** Python, PyTorch, ONNX / ONNX Runtime, OpenVINO, RF-DETR, YOLO11, ByteTrack, Pydantic AI, RAG, Embeddings (`bge-m3`, `Qwen3-Embedding`)
+* **ML / CV / LLM:** Python, PyTorch, CUDA, OpenCV, ONNX / ONNX Runtime, OpenVINO, RF-DETR, YOLO11, ByteTrack, ControlNet, CodeFormer, Pydantic AI, RAG, Embeddings (`bge-m3`, `Qwen3-Embedding`)
 * **Backend & Data:** FastAPI, Pydantic v2, SQLAlchemy 2.0 (async), PostgreSQL, pgvector, Redis, Celery, MinIO S3
 * **MLOps & Infra:** Docker, Docker Compose, Prometheus, Grafana, NVIDIA DCGM Exporter, GitHub Actions, pytest, uv
 
 ---
 
-### Selected Repositories
+### Projects
 * **[PipeSim](https://github.com/valeramlops/PipeSim)** — MLOps pipeline simulator platform with FastAPI, PostgreSQL, Celery, Docker Compose, CI/CD, Prometheus, Grafana, and NVIDIA DCGM monitoring.
-* **HydraQ_Alpha** *(in progress)* — Research QMLOps prototype for chaotic dynamics modeling via Quantum Reservoir Computing (`PyTorch complex64`, FastAPI, Celery, MinIO S3).
-* **AI Shop Assistant** *(in progress)* — LLM agent with hybrid PostgreSQL search (`pgvector` + `tsvector`), tool calling, and automated quality/cost evals.
+* **[AI Shop Assistant](https://github.com/valeramlops/shop-ai-assistant)** *(In Progress)* — LLM agent with hybrid PostgreSQL search (`pgvector` + `tsvector`), tool calling, and automated quality/cost evals.
+* **[HydraQ_Alpha](https://github.com/valeramlops/HydraQ_Alpha)** *(In Progress)* — Early-stage QMLOps research prototype for chaotic dynamics modeling via Quantum Reservoir Computing (`PyTorch complex64`, FastAPI, Celery, MinIO S3).
 
 ---
 
