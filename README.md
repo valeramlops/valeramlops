@@ -32,4 +32,4 @@
 
 ### Contacts
 * **Telegram:** [@jolichaos](https://t.me/jolichaos)
-* **Email:** vorobevpp24@gmail.com
+* **Email:** valeramlops@gmail.com
